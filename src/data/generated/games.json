@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-23T16:48:44.510Z",
+    "generatedAt": "2026-11-30T17:39:22.085Z",
     "count": 83,
     "embeddings": true,
     "model": "Xenova/all-MiniLM-L6-v2",
@@ -15,7 +15,7 @@
     "hasCovers": true,
     "coverCount": 82,
     "videoCount": 141,
-    "momentCount": 525
+    "momentCount": 585
   },
   "journey": [
     "need-for-speed-payback",
@@ -9875,14 +9875,253 @@
       "igdbGenres": [],
       "igdbThemes": [],
       "takeaway": [],
-      "moments": [],
+      "moments": [
+        {
+          "t": 0,
+          "label": "Meeting Mr. Semi",
+          "detail": "A quick transaction sets the beginning of the adventure.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "trade",
+            "shopping",
+            "interaction"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 777,
+          "label": "Rookwood and Harlow's Threat",
+          "detail": "Natai warns about the dangerous duo lurking around Hogsmeade.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "threat",
+            "warning",
+            "mystery"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 996,
+          "label": "Merlin's Trial Introduction",
+          "detail": "A researcher explains the mysteries of Merlin and his trials.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "puzzle",
+            "exploration",
+            "lore"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 1637,
+          "label": "Meeting Scrope",
+          "detail": "The house-elf Scrope enlists help to find his late mistress's pages.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "quest",
+            "house-elf",
+            "mystery"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 2389,
+          "label": "Dueling Tournament Final",
+          "detail": "The hero fights through the final round and wins the tournament champion title.",
+          "kind": "boss",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "duel",
+            "tournament"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 3508,
+          "label": "Learning Expelliarmus",
+          "detail": "Professor Hecat teaches the powerful disarming charm after completing assignments.",
+          "kind": "tip",
+          "spoiler": false,
+          "tags": [
+            "spell",
+            "combat",
+            "lesson"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 4403,
+          "label": "Following Richard Jackdor",
+          "detail": "The ghost Richard Jackdor leads the way toward a secret cavern.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "ghost",
+            "exploration",
+            "adventure"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 6420,
+          "label": "The Map Chamber",
+          "detail": "The student discovers the map chamber and meets Professor Rackham.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "ancient magic",
+            "revelation",
+            "lore"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 7089,
+          "label": "Flying Class Practice",
+          "detail": "Madam Kagawa leads a flying class, teaching the basics of broom movement.",
+          "kind": "exploration",
+          "spoiler": false,
+          "tags": [
+            "flying",
+            "broom",
+            "lesson"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 8153,
+          "label": "Broom Upgrades",
+          "detail": "Albie Weeks introduces time trials for broom enhancements at the Quidditch pitch.",
+          "kind": "tip",
+          "spoiler": false,
+          "tags": [
+            "broom",
+            "upgrade",
+            "side quest"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 8306,
+          "label": "Broom Race against Imelda",
+          "detail": "A high-speed time trial race against Imelda Reyes at the Quidditch pitch.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "flying",
+            "race",
+            "competition"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 9004,
+          "label": "Entering the Undercroft",
+          "detail": "Sebastian introduces the secret Undercroft, a hidden sanctuary for magic practice.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "secrets",
+            "friendship",
+            "sanctuary"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 9379,
+          "label": "Learning Confringo",
+          "detail": "Sebastian teaches the blasting curse Confringo in the secret Undercroft.",
+          "kind": "tip",
+          "spoiler": false,
+          "tags": [
+            "spell",
+            "combat",
+            "lesson"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 9631,
+          "label": "Confrontation with Ominous",
+          "detail": "Ominous discovers the unauthorized use of the Undercroft and delivers a warning.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "confrontation",
+            "secret",
+            "warning"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 9927,
+          "label": "The Room of Requirement",
+          "detail": "Professor Weasley reveals the magical Room of Requirement and its hidden depths.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "room of requirement",
+            "discovery",
+            "magic"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 10014,
+          "label": "Clearing the Room",
+          "detail": "Casting Evanesco on old furniture generates moonstone resources.",
+          "kind": "puzzle",
+          "spoiler": false,
+          "tags": [
+            "puzzle",
+            "crafting",
+            "cleanup"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        },
+        {
+          "t": 11076,
+          "label": "Conjuration and Spellcrafts",
+          "detail": "Learning how to use spellcrafts to conjure potion stations and potting tables.",
+          "kind": "tip",
+          "spoiler": false,
+          "tags": [
+            "crafting",
+            "tutorial",
+            "building"
+          ],
+          "videoId": "xMX3gg6GNH0",
+          "source": "ai"
+        }
+      ],
       "videos": [
         {
           "id": "xMX3gg6GNH0",
           "title": "Hogwarts Legacy | Part 1 | PS5 |LIVE |WrapedReality",
           "publishedAt": "2025-09-26T20:35:05Z",
           "duration": 11865,
-          "summary": null
+          "summary": "This video follows a Hogwarts Legacy student through Merlin trials, dueling tournaments, ancient magic discoveries, and unlocking the Room of Requirement."
         },
         {
           "id": "aub10_uLltM",
@@ -10551,7 +10790,7 @@
           "id": "eZ0ckFYczOo",
           "title": "Resident Evil 2| As - Leon S. Kennedy | PS5 |LIVE |WrapedReality",
           "publishedAt": "2026-01-17T16:23:40Z",
-          "duration": 18212,
+          "duration": 18213,
           "summary": null
         },
         {
@@ -10746,7 +10985,260 @@
       "igdbGenres": [],
       "igdbThemes": [],
       "takeaway": [],
-      "moments": [],
+      "moments": [
+        {
+          "t": 2,
+          "label": "Awakening and Escape",
+          "detail": "Players start the co-op session and navigate an initial escape sequence.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "co-op",
+            "start",
+            "escape"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 208,
+          "label": "Surviving the Pressure",
+          "detail": "Encounter early threats and enemies while trying to find a way out.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "enemies",
+            "pressure"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 614,
+          "label": "Control Room Hatch",
+          "detail": "Operate panels and open hatches to progress through the area.",
+          "kind": "puzzle",
+          "spoiler": false,
+          "tags": [
+            "puzzle",
+            "control",
+            "panel"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 790,
+          "label": "Island Control Switch",
+          "detail": "Locate and switch on the island control mechanism.",
+          "kind": "exploration",
+          "spoiler": false,
+          "tags": [
+            "exploration",
+            "switch",
+            "island"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 904,
+          "label": "Protective Detail Confrontation",
+          "detail": "Discuss security details and past events like Raccoon City.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "story",
+            "dialogue",
+            "characters"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 1089,
+          "label": "Heat and Hostiles",
+          "detail": "Face intense combat situations with heat and approaching hostiles.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "heat",
+            "action"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 1586,
+          "label": "Heading to Simmons",
+          "detail": "Navigate towards the long building to meet with Simmons.",
+          "kind": "exploration",
+          "spoiler": false,
+          "tags": [
+            "exploration",
+            "route",
+            "meeting"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 1809,
+          "label": "Defensive Stand",
+          "detail": "Hold your ground against incoming attacks and threats.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "defense",
+            "enemies"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 2532,
+          "label": "Hurry Up and Fight",
+          "detail": "Rushed movement leads directly into urgent combat encounters.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "urgent",
+            "action"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 2880,
+          "label": "Targeting Enemies",
+          "detail": "Coordinate attacks on specific targets in the area.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "combat",
+            "target",
+            "strategy"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 3087,
+          "label": "Testing Command Room",
+          "detail": "Investigate the enemy testing and command facility rooms.",
+          "kind": "exploration",
+          "spoiler": false,
+          "tags": [
+            "exploration",
+            "room",
+            "facility"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 3254,
+          "label": "Key Witness Reveal",
+          "detail": "Confrontations arise regarding a key witness and national security.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "story",
+            "witness",
+            "confrontation"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 3514,
+          "label": "Confronting Simmons",
+          "detail": "Talk with Simmons about the president and unfolding chaos.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "story",
+            "simmons",
+            "president"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 3723,
+          "label": "Monster Encounter",
+          "detail": "Face off against monstrous threats tied to the ongoing chaos.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "combat",
+            "monster",
+            "boss"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 3958,
+          "label": "Locating the Objective",
+          "detail": "Search the area to find the next objective or person.",
+          "kind": "exploration",
+          "spoiler": false,
+          "tags": [
+            "exploration",
+            "search",
+            "objective"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 4208,
+          "label": "Viral Revelations",
+          "detail": "Discussion turns toward viruses and critical information.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "story",
+            "viruses",
+            "plot"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 4450,
+          "label": "Communication Check",
+          "detail": "Check in with team members via radio links.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "story",
+            "communication",
+            "radio"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        },
+        {
+          "t": 4578,
+          "label": "Final Stretch",
+          "detail": "Wrap up the cooperative session as the journey nears its end.",
+          "kind": "other",
+          "spoiler": false,
+          "tags": [
+            "other",
+            "ending",
+            "co-op"
+          ],
+          "videoId": "Dy7z1_wjqVw",
+          "source": "ai"
+        }
+      ],
       "videos": [
         {
           "id": "2QzMK7s3JUQ",
@@ -10760,7 +11252,7 @@
           "title": "RE6 CO-OP",
           "publishedAt": "2026-06-15T05:42:36Z",
           "duration": 4656,
-          "summary": null
+          "summary": "Two players experience the cooperative campaign and intense survival action of Resident Evil 6."
         }
       ],
       "firstVideoAt": "2025-10-26T16:15:27Z",
@@ -12453,6 +12945,358 @@
           ],
           "videoId": "f-BJB5t9Q3c",
           "source": "ai"
+        },
+        {
+          "t": 37,
+          "label": "Goku Meets Goku Black",
+          "detail": "Goku encounters an alternate version of himself known as Goku Black.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "goku",
+            "goku black",
+            "vegeta"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 160,
+          "label": "Goku vs. Goku Black",
+          "detail": "Goku tests his strength against Goku Black in a fierce combat encounter.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "goku",
+            "goku black",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 236,
+          "label": "Spirit Bomb vs. Goku Black",
+          "detail": "Goku charges the Spirit Bomb to fight Goku Black in an intense battle.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "goku",
+            "goku black",
+            "spirit bomb"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 383,
+          "label": "Lord Beerus Appears",
+          "detail": "Lord Beerus enters the scene to observe the godly conflict unfolding.",
+          "kind": "boss",
+          "spoiler": true,
+          "tags": [
+            "beerus",
+            "goku",
+            "story"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 1010,
+          "label": "Zamasu's True Plan",
+          "detail": "Zamasu reveals his malicious intentions and divine ambitions to Goku.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "zamasu",
+            "goku",
+            "story"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 1116,
+          "label": "Goku Fights Zamasu",
+          "detail": "Goku battles against Zamasu in a grueling test of strength and endurance.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "zamasu",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 1536,
+          "label": "Vegeta's Final Flash",
+          "detail": "Vegeta unleashes the Final Flash against the formidable divine enemies.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "vegeta",
+            "zamasu",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 1741,
+          "label": "The Truth of the Time Ring",
+          "detail": "The origin of Goku Black and the stolen body of Goku are fully explained.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "zamasu",
+            "goku",
+            "black",
+            "story"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 2098,
+          "label": "The Fate of Chi-Chi and Goten",
+          "detail": "Zamasu reveals the tragic fate of Chi-Chi and Goten, enraging Goku.",
+          "kind": "emotional",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "zamasu",
+            "emotional"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 2399,
+          "label": "Divine Wrath of Zamasu",
+          "detail": "Zamasu channels his divine rage into devastating attacks against the Saiyans.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "zamasu",
+            "goku",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 2964,
+          "label": "Fusion of Goku and Vegeta",
+          "detail": "Goku and Vegeta fuse into Vegito to face the ultimate fused enemy.",
+          "kind": "story",
+          "spoiler": true,
+          "tags": [
+            "vegito",
+            "zamasu",
+            "fusion"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 2994,
+          "label": "Super Saiyan Blue Vegito",
+          "detail": "Vegito uses Super Saiyan Blue to battle the powerful fused Zamasu.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "vegito",
+            "zamasu",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 4690,
+          "label": "Universe 6 Training Match",
+          "detail": "Goku engages in a training match with Universe 6 warriors before the tournament.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "goku",
+            "training",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 5081,
+          "label": "Rules of the Tournament of Power",
+          "detail": "The grand rules for the upcoming Tournament of Power are formally announced.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "tournament",
+            "rules",
+            "story"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 5269,
+          "label": "Berserk Kale Emerges",
+          "detail": "Kale transforms into her berserk Legendary Super Saiyan form, shocking everyone.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "kale",
+            "combat",
+            "tournament"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 5888,
+          "label": "Fast-Paced Speed Battle",
+          "detail": "Goku uses his speed and tactical moves against tricky opponents in the arena.",
+          "kind": "combat",
+          "spoiler": false,
+          "tags": [
+            "goku",
+            "combat",
+            "tournament"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 6285,
+          "label": "Preparing the Spirit Bomb",
+          "detail": "Goku prepares the Spirit Bomb as a last resort against the unstoppable Jiren.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "jiren",
+            "spirit bomb"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 6551,
+          "label": "Autonomous Ultra Instinct",
+          "detail": "Goku achieves the elusive Autonomous Ultra Instinct state against Jiren.",
+          "kind": "other",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "ultra instinct",
+            "transformation"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 6999,
+          "label": "Kefla Fuses",
+          "detail": "Caulifla and Kale use the Potara earrings to fuse into the powerful Kefla.",
+          "kind": "other",
+          "spoiler": true,
+          "tags": [
+            "kefla",
+            "fusion",
+            "tournament"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 7570,
+          "label": "Ultra Instinct Returns",
+          "detail": "Goku taps back into Autonomous Ultra Instinct to battle Kefla.",
+          "kind": "other",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "kefla",
+            "ultra instinct"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 7828,
+          "label": "Jiren Ignites with Power",
+          "detail": "Jiren unleashes his terrifying hidden power, overwhelming the remaining fighters.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "jiren",
+            "combat",
+            "tournament"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 8020,
+          "label": "Vegeta's Sacrifice",
+          "detail": "Vegeta entrusts his remaining energy to Goku after falling in battle.",
+          "kind": "emotional",
+          "spoiler": true,
+          "tags": [
+            "vegeta",
+            "goku",
+            "emotional"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 8336,
+          "label": "Goku Surpasses Limits",
+          "detail": "Goku pushes past his limits to challenge Jiren's overwhelming power.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "jiren",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 8825,
+          "label": "Teamwork Defeats Jiren",
+          "detail": "Goku and Frieza team up to eliminate Jiren from the Tournament of Power.",
+          "kind": "combat",
+          "spoiler": true,
+          "tags": [
+            "goku",
+            "frieza",
+            "jiren",
+            "combat"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
+        },
+        {
+          "t": 8962,
+          "label": "Farewell to Universe 11",
+          "detail": "The tournament concludes, and the warriors share parting words of mutual respect.",
+          "kind": "story",
+          "spoiler": false,
+          "tags": [
+            "story",
+            "jiren",
+            "goku"
+          ],
+          "videoId": "XDPNHV16wIg",
+          "source": "ai"
         }
       ],
       "videos": [
@@ -12475,7 +13319,7 @@
           "title": "DRAGON BALL SPARKING ZERO JIREN| PS5 |🔴 LIVE 🔴 |WrapedReality",
           "publishedAt": "2026-02-15T09:02:44Z",
           "duration": 9393,
-          "summary": null
+          "summary": "Goku battles formidable foes like Goku Black, Zamasu, and Jiren in intense tournament and timeline battles."
         },
         {
           "id": "vlUCF3NPc-A",
